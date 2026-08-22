@@ -1,34 +1,16 @@
 {
   "name": "titan-pro-landing-page",
   "version": "1.0.0",
-  "description": "Landing page moderna e de alta conversão para o smartwatch Titan Pro, com servidor HTTP nativo em Node.js e captura de leads.",
-  "main": "server.js",
+  "description": "Landing page moderna e de alta conversão para o smartwatch Titan Pro",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js",
-    "build": "echo Static build complete"
+    "dev": "node server.js"
   },
   "keywords": [
     "landing-page",
     "smartwatch",
-    "titan-pro",
-    "ecommerce",
-    "sales-page",
-    "conversion-rate-optimization",
-    "responsive-design",
-    "nodejs"
+    "titan-pro"
   ],
   "author": "bernardoaoliveora",
-  "license": "MIT",
-  "engines": {
-    "node": ">=18.0.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bernardoaoliveora/vendas-relogio.git"
-  },
-  "bugs": {
-    "url": "https://github.com/bernardoaoliveora/vendas-relogio/issues"
-  },
-  "homepage": "https://github.com/bernardoaoliveora/vendas-relogio#readme"
+  "license": "MIT"
 }
