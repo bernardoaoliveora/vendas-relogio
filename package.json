@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "test": "echo \"Info: No automated tests specified yet.\" && exit 0"
+    "build": "echo Static build complete"
   },
   "keywords": [
     "landing-page",
