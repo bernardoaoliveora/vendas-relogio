@@ -12,5 +12,8 @@
     "titan-pro"
   ],
   "author": "bernardoaoliveora",
-  "license": "MIT"
+  "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  }
 }
