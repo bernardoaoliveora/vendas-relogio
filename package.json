@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Landing page moderna e de alta conversão para o smartwatch Titan Pro",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node dev-server.js",
+    "dev": "node dev-server.js"
   },
   "keywords": [
     "landing-page",
