@@ -7,11 +7,20 @@
     "start": "node server.js",
     "dev": "node server.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bernardoaoliveora/vendas-relogio.git"
+  },
   "keywords": [
     "landing-page",
     "smartwatch",
-    "titan-pro"
+    "titan-pro",
+    "ecommerce",
+    "conversion-rate-optimization"
   ],
-  "author": "bernardoaoliveora",
-  "license": "MIT"
+  "author": "bnwebstudio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
 }

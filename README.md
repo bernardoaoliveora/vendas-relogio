@@ -126,10 +126,11 @@ Por ser uma aplicação web otimizada com servidor nativo, este projeto pode ser
 
 ---
 
-## 👤 Autor
+## 👤 Autor & Desenvolvimento
 
-Desenvolvido por **Bernardo Oliveira**  
-- **GitHub:** [@bernardoaoliveora](https://github.com/bernardoaoliveora)
+Desenvolvido por **Bernardo Oliveira** / **bnwebstudio**  
+- **GitHub:** [@bnwebstudio](https://github.com/bnwebstudio) | [@bernardoaoliveora](https://github.com/bernardoaoliveora)
+- **Repositório:** [vendas-relogio](https://github.com/bernardoaoliveora/vendas-relogio)
 
 ---
 

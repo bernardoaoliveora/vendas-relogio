@@ -1,21 +1,23 @@
 # ==========================================
 # Git Ignore - Titan Pro Landing Page
+# Produção & DevOps - Segurança e Limpeza
 # ==========================================
 
-# Ambientes e Segredos (Environment Variables)
+# 1. Variáveis de Ambiente e Segredos (Environment & Secrets)
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-*.env.backup
+.env*.local
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
 
-# Dependências (Dependencies)
+# 2. Dependências (Dependencies)
 node_modules/
 jspm_packages/
 web_modules/
 
-# Logs e Depuração (Logs & Debugging)
+# 3. Logs e Depuração (Logs & Debugging)
 logs/
 *.log
 npm-debug.log*
@@ -24,7 +26,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# Builds e Arquivos Temporários (Builds & Temp)
+# 4. Builds e Arquivos Temporários (Builds & Temp)
 dist/
 build/
 out/
@@ -32,8 +34,17 @@ out/
 tmp/
 temp/
 scratch/
+*.tmp
+*.temp
 
-# IDEs e Editores de Código (IDE & Editor Files)
+# 5. Backups e Arquivos Legados (Backups & Old Files)
+old/
+*.bak
+*.backup
+*.backup.*
+*~
+
+# 6. IDEs e Editores de Código (IDE & Editor Files)
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
@@ -47,11 +58,11 @@ scratch/
 *.swp
 *.swo
 
-# Configurações de IA e Ferramentas Internas (Local AI / Assistant Tools)
+# 7. Configurações de IA e Ferramentas Internas (Local AI / Assistant Tools)
 .agents/
 .gemini/
 
-# Arquivos do Sistema Operacional (OS Generated Files)
+# 8. Arquivos de Sistema Operacional (OS Generated Files)
 .DS_Store
 .DS_Store?
 ._*
@@ -60,8 +71,3 @@ scratch/
 ehthumbs.db
 Thumbs.db
 [Dd]esktop.ini
-
-# Pastas e Backups Legados (Legacy & Draft Backups)
-old/
-*.bak
-*.backup
